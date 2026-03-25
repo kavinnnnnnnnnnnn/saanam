@@ -743,6 +743,30 @@ h2 {
     font-weight: 600;
 }
 
+.qr-code-box {
+    margin-top: 30px;
+    background: var(--white);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    display: inline-block;
+    text-align: center;
+    border: 1px solid #edf2ed;
+}
+
+.qr-code-box p {
+    color: var(--primary-dark);
+    margin-bottom: 12px;
+    font-size: 15px;
+}
+
+.qr-code-box img {
+    max-width: 140px;
+    height: auto;
+    border-radius: 8px;
+    border: 3px solid var(--primary-lime);
+}
+
 .contact-form {
     background: var(--white);
     padding: 50px;
