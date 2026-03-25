@@ -443,32 +443,18 @@ h2 {
     text-align: center;
 }
 
-.btn-primary {
-    background-color: var(--primary-gold) !important;
-    color: var(--primary-dark) !important;
-    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
-    border: 2px solid var(--primary-gold);
-}
-
-.btn-primary:hover {
+.btn-primary, .btn-secondary {
     background-color: var(--white) !important;
     color: var(--primary-dark) !important;
-    border-color: var(--white);
+    border: 2px solid var(--white) !important;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.btn-primary:hover, .btn-secondary:hover {
+    background-color: transparent !important;
+    color: var(--white) !important;
     transform: translateY(-5px) scale(1.05);
     box-shadow: 0 15px 30px rgba(255, 255, 255, 0.4);
-}
-
-.btn-secondary {
-    border: 2px solid var(--white);
-    color: var(--white);
-    background-color: transparent;
-}
-
-.btn-secondary:hover {
-    background-color: var(--white);
-    color: var(--primary-dark);
-    transform: translateY(-5px) scale(1.05);
-    box-shadow: 0 15px 30px rgba(255, 255, 255, 0.3);
 }
 
 .scroll-indicator {
