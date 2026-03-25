@@ -284,6 +284,8 @@ h2 {
 .hero-content {
     position: relative;
     max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
     z-index: 2;
 }
 
@@ -415,6 +417,7 @@ h2 {
 
 .hero-btns {
     display: flex;
+    justify-content: center;
     gap: 20px;
 }
 
