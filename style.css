@@ -10,6 +10,12 @@
     --text: #333333;
     --text-muted: #666666;
     
+    /* Missing Variables Added */
+    --primary-gold: #f4b400;
+    --primary-lime: #6abf3a;
+    --glass-bg: rgba(255, 255, 255, 0.95);
+    --light-bg: #f5f8f5;
+    
     /* Typography */
     --font-heading: 'Montserrat', sans-serif;
     --font-body: 'Inter', sans-serif;
@@ -263,13 +269,13 @@ h2 {
 
 /* Hero Section */
 #hero {
-    height: 100vh;
+    min-height: 100vh;
     background: url('https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&q=80&w=2000') center/cover no-repeat;
     display: flex;
     align-items: center;
     position: relative;
     color: var(--white);
-    padding: 0;
+    padding: 140px 0 100px;
 }
 
 .hero-overlay {
@@ -418,7 +424,10 @@ h2 {
 .hero-btns {
     display: flex;
     justify-content: center;
+    align-items: center;
     gap: 20px;
+    width: 100%;
+    margin-top: 30px;
 }
 
 .btn {
@@ -427,30 +436,39 @@ h2 {
     font-weight: 600;
     text-decoration: none;
     transition: var(--transition);
-    display: inline-block;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 220px;
+    text-align: center;
 }
 
 .btn-primary {
     background-color: var(--primary-gold) !important;
     color: var(--primary-dark) !important;
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    border: 2px solid var(--primary-gold);
 }
 
 .btn-primary:hover {
-    background-color: var(--white);
+    background-color: var(--white) !important;
+    color: var(--primary-dark) !important;
+    border-color: var(--white);
     transform: translateY(-5px) scale(1.05);
-    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 15px 30px rgba(255, 255, 255, 0.4);
 }
 
 .btn-secondary {
     border: 2px solid var(--white);
     color: var(--white);
+    background-color: transparent;
 }
 
 .btn-secondary:hover {
     background-color: var(--white);
     color: var(--primary-dark);
-    transform: translateY(-5px);
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 15px 30px rgba(255, 255, 255, 0.3);
 }
 
 .scroll-indicator {
